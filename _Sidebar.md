@@ -55,7 +55,7 @@
 - [2023-05-22](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9005%E2%80%9022-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-06-08](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9006%E2%80%9008-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [2023-06-26](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9006%E2%80%9026-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-- [2023-07-20](https://github.com/linkarchive/LinkArchive/wiki/2023.07.20-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [2023-07-20](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9020-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 # 🎨 Design
 - [디자인](https://www.figma.com/file/BjdWJV1mbLQz2jUqS1bLuo/%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=0-1&mode=design&t=AuC9PrpQpYJCnGTe-0)
