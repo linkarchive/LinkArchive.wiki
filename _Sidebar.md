@@ -70,7 +70,6 @@
 - [와이어 프레임 v1](https://www.figma.com/file/GWAQG7270OqJXbTKArUjCH/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?type=whiteboard&t=AuC9PrpQpYJCnGTe-0)
 - [와이어 프레임 v2](https://www.figma.com/file/h7Idnh5c59mgmx52ScfArY/%ED%8A%B8%EC%9C%99%ED%81%B4(Twincle)?type=design&node-id=0%3A1&mode=design&t=PWah2rSOqRPta63Q-1)
 # 🛠 Release Note
-### 프론트엔드
 - [0.1.0](https://github.com/linkarchive/LinkArchive/wiki/%5BFE%5D-0.1.0)
 - [0.1.1](https://github.com/linkarchive/LinkArchive/wiki/%5BFE%5D-0.1.1)
 - [0.1.2](https://github.com/linkarchive/LinkArchive/wiki/%5BFE%5D-0.1.2)
