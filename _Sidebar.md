@@ -27,6 +27,12 @@
 - [2023-07-19](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9019-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2023-07-20](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9020-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2023-07-21](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9021-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-24](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9024-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-25](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9025-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-26](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9026-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-27](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9027-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-28](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9028-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-31](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9031-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 회의록
 - [2023-04-19](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9004%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -50,6 +56,8 @@
 - [2023-07-13](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9013-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-07-17](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9017-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-07-20](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9020-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023-07-24](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9024-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023-07-31](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9007%E2%80%9031-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 회고록
 - [2023-05-22](https://github.com/linkarchive/LinkArchive/wiki/2023%E2%80%9005%E2%80%9022-%ED%9A%8C%EC%9D%98%EB%A1%9D)
